@@ -27,7 +27,8 @@ if (!QAIP_API_KEY) {
   throw new Error("QAIP_API_KEY is required");
 }
 
-const QAIP_BASE_URL = process.env.QAIP_BASE_URL;
+const QAIP_BASE_URL =
+  process.env.QAIP_BASE_URL || "https://developer.qaip.com/api/v1";
 if (!QAIP_BASE_URL) {
   logger.error("QAIP_BASE_URL is not set");
   throw new Error("QAIP_BASE_URL is required");

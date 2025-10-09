@@ -29,8 +29,7 @@ cp .env.example .env
 必要な環境変数：
 - `SLACK_BOT_TOKEN`: Bot User OAuth Token (xoxb- で始まる)
 - `SLACK_APP_TOKEN`: Slack App Token (xapp- で始まる)
-- `QAIP_API_KEY`: QAIP API Key
-- `QAIP_BASE_URL`: QAIP Base URL
+- `QAIP_API_KEY`: QAIP API Key。[QAIPダッシュボード](https://developer.qaip.com/dashboard/apikeys)から発行可能です。
 
 その他の環境変数（任意）：
 - `NODE_ENV`: 実行環境（`production` に設定すると JSON 形式のログ出力、それ以外は人間が読みやすい形式で出力）
